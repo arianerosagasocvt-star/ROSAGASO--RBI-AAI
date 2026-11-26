@@ -1,0 +1,218 @@
+css
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0 0 20px;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 20px 0 12px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.view-link {
+    color: black;
+    font-size: 13px;
+}
+
+form {
+    width: 100%;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    background-color: white;
+    font-size: 13px;
+}
+
+input[type="submit"],
+button {
+    padding: 10px;
+    background-color: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+input[type="submit"] {
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background-color: black;
+}
+
+td button {
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+}
+
+td button:hover {
+    background-color: #f5f5f5;
+    color: black;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    background-color: white;
+}
+
+th {
+    background-color: #e0e0e0;
+    color: black;
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+    white-space: nowrap;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+td a {
+    color: black;
+    text-decoration: underline;
+}
+
+td a:hover {
+    color: #555;
+}
+
+td a {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    text-decoration: none;
+}
+
+td a:hover {
+    background-color: #f5f5f5;
+    color: black;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+select {
+    width: 100%; 
+    height: 36px; 
+    box-sizing: border-box; 
+    padding: 9px; 
+    margin-bottom:18px; 
+    border: 1px solid #ccc; 
+    background-color: white; 
+    font-size: 13px; 
+    display: block;
+}
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.show-password input {
+    width: auto;
+}
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.show-password input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    height: 36px;
+    padding: 9px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    background-color: white;
+    font-size: 13px;
+    display: block;
+}
+
+.welcome-message {
+    text-align: center;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.container {
+    position: relative;
+}
+
+.logout-link {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    margin: 0;
+}
+
+.logout-link a {
+    color: black;
+    text-decoration: underline;
+    font-size: 13px;
+}
+
+.back-home a {
+    color: black;
+    text-decoration: none;
+}
